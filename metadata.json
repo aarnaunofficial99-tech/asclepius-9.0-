@@ -1,0 +1,6 @@
+{
+  "name": "Studio CTA & Footer",
+  "description": "Cinematic full-width CTA and footer section with HLS video background and liquid glassmorphism effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
